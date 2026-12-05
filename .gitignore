@@ -1,0 +1,40 @@
+﻿# Python
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# React / Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+*service-account*.json
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Local Firebase cache
+.firebase/
+
+# Backup archives
+*.zip
